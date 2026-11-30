@@ -39,8 +39,11 @@ void Play::Init()
 	// 透過色の設定を元に戻す
 	SetTransColor(0, 0, 0);
 
+	se_title_button = LoadSoundMem(_T("data/title_button.mp3"));
 	se_title_engine = LoadSoundMem(_T("data/title_engine.mp3"));
 	se_play_engine = LoadSoundMem(_T("data/play_engine.mp3"));
+	se_play_wind = LoadSoundMem(_T("data/play_wind.mp3"));
+	se_play_out = LoadSoundMem(_T("data/play_out.mp3"));
 }
 
 // 入力処理
@@ -125,6 +128,7 @@ void Play::Update()
 		else {
 			// タイトルからメニューへ
 			if (KeyPush(KEY_INPUT_SPACE)) {
+				PlaySoundMem(se_title_button, DX_PLAYTYPE_BACK);
 				title.menu = true;
 			}
 		}
@@ -176,6 +180,7 @@ void Play::Update()
 		{
 			ResetGame();
 			game_mode = TITLE;
+			title.menu = true;
 		}
 		break;
 	}
@@ -236,16 +241,10 @@ void Play::Render()
 		DrawHandleImage();
 
 		// スコア
-		DrawFormatString(
-			20, 20, 0xFFFFFF,
-			_T("SCORE: %d"), score
-		);
+		//DrawFormatString(20, 20, 0xFFFFFF,_T("SCORE: %d"), score);
 
 		// スピード
-		DrawFormatString(
-			20, 50, 0xFFFFFF,
-			_T("SPEED: %.2f"), speed
-		);
+		//DrawFormatString(20, 50, 0xFFFFFF,_T("SPEED: %.2f"), speed);
 
 		// visorRain.Draw();
 
@@ -273,18 +272,18 @@ void Play::Render()
 		);
 
 		DrawString(
-			510, 220,
+			575, 220,
 			_T("GAME OVER"),
 			0xFF3333
 		);
 
 		DrawFormatString(
-			550, 300, 0xFFFFFF,
+			580, 300, 0xFFFFFF,
 			_T("SCORE: %d"), score
 		);
 
 		DrawString(
-			430, 380,
+			525, 380,
 			_T("PRESS SPACE TO RETRY"),
 			0xFFFFFF
 		);
@@ -393,7 +392,6 @@ void Play::ResetGame()
 }
 
 // プレイヤー更新処理
-
 void Play::UpdatePlayer()
 {
 	// ------------------------------------
@@ -650,7 +648,11 @@ void Play::CheckCollision()
 		// 一定距離以内ならゲームオーバー
 		if (distance < 0.27f)
 		{
+			// 音声を止める
 			StopSoundMem(se_play_engine);
+			StopSoundMem(se_play_wind);
+			// 衝突音を流す
+			PlaySoundMem(se_play_out, DX_PLAYTYPE_BACK);
 			game_mode = RESULT;
 			return;
 		}
@@ -772,6 +774,7 @@ void Play::UpdateFade()
 			// プレイ画面へ
 			game_mode = PLAY;
 			PlaySoundMem(se_play_engine, DX_PLAYTYPE_LOOP);
+			PlaySoundMem(se_play_wind, DX_PLAYTYPE_LOOP);
 		}
 
 		break;
@@ -854,18 +857,6 @@ void Play::RenderFade()
 
 		// 6. ハンドル
 		DrawHandleImage();
-
-		// 7. スコア
-		DrawFormatString(
-			20, 20, 0xFFFFFF,
-			_T("SCORE: %d"), score
-		);
-
-		// 8. スピード
-		DrawFormatString(
-			20, 50, 0xFFFFFF,
-			_T("SPEED: %.2f"), speed
-		);
 
 		// 通常プレイ時と同じ画面の暗さ
 		SetDrawBlendMode(DX_BLENDMODE_ALPHA, 40);

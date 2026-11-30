@@ -25,6 +25,9 @@ void Title::Draw(int selectedMode)
             }
         }else {
             DrawStringToHandle(70, 450, _T("ー操作方法ー"), GetColor(255, 255, 255), FontHandle);
+            DrawStringToHandle(70, 500, _T("A・Dまたは、←・→で左右移動"), GetColor(255, 255, 255), FontHandle);
+            DrawStringToHandle(70, 550, _T("ヒント！移動が遅れて動くので早めの判断が必須！"), GetColor(255, 255, 255), FontHandle);
+            DrawStringToHandle(70, 600, _T("２.タイトルに戻る"), GetColor(255, 255, 255), FontHandle);
         }
     }else {
         if (selectedMode == 0) { DrawStringToHandle(70, 450, _T("ーゲーム設定ー(現在:イージーモード)"), GetColor(255, 255, 255), FontHandle); }

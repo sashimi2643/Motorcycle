@@ -142,8 +142,11 @@ class Play : public ProcessBase
 	int shakeY = 0;
 
 	// SE‚Ì•Ï”
+	int se_title_button;
 	int se_title_engine;
 	int se_play_engine;
+	int se_play_wind;
+	int se_play_out;
 
 	// •â•ˆ—
 	void ResetGame();

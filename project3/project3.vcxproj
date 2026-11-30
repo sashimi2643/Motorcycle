@@ -102,12 +102,12 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\koyo\source\repos\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Users\koyo\source\repos\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -118,12 +118,12 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\project3\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\koyo\source\repos\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\project3\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\project3\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Users\koyo\source\repos\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\com\source\repos\sashimi2643\Motorcycle\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;C:\Users\koyo\source\repos\project3\project3\DxLib_VC\プロジェクトに追加すべきファイル_VC用;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
